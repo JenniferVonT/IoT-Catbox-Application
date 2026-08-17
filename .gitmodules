@@ -1,0 +1,10 @@
+
+[submodule "backend"]
+	path = backend
+	url = git@github.com:JenniferVonT/IoT-CatBox-Backend.git
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:JenniferVonT/IoT-CatBox-Frontend.git
+[submodule "hardware"]
+	path = raspberry-pi
+	url = git@github.com:JenniferVonT/IoT-CatBox-RPP-Sensors.git
