@@ -8,3 +8,6 @@
 [submodule "hardware"]
 	path = raspberry-pi
 	url = git@github.com:JenniferVonT/IoT-CatBox-RPP-Sensors.git
+[submodule "raspberry-pi"]
+	path = raspberry-pi
+	url = git@github.com:JenniferVonT/IoT-CatBox-RPP-Sensors.git
